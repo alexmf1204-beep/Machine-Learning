@@ -1,0 +1,4 @@
+Example,Actor,Sentence,SAD duration,Real HAPPY duration,Estimated tempo ratio,Mean absolute U-Net pitch change,Mean absolute U-Net log energy change
+1,1011,TIE,3.77,2.47,0.838,1.942,0.141
+2,1027,MTI,2.2,2.34,0.955,2.022,0.146
+3,1041,TIE,3.04,2.54,0.838,2.022,0.146
