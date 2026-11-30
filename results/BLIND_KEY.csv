@@ -1,0 +1,5 @@
+Example,A,B
+1,U-Net,Baseline
+2,U-Net,Baseline
+3,U-Net,Baseline
+4,Baseline,U-Net
