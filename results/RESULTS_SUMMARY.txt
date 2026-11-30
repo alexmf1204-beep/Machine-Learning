@@ -1,0 +1,18 @@
+Project 3 — Final measured results
+Author: Alejandro Martinez Ferreira
+
+CREMA-D paired SAD/HAPPY recordings: 329
+Train / validation / test pairs: 231 / 47 / 51
+Actor-disjoint split: 63 / 14 / 14
+Epochs trained: 7
+Best validation loss: 0.5846034846407302
+
+Pitch correction MAE in semitones:
+No change 3.223586
+Fixed shift 2.505092
+U-Net 2.468769
+Local pitch-shape MAE:
+Fixed shift 2.001153
+U-Net 1.964870
+
+The U-Net achieves an approximate 1.4% reduction in pitch correction MAE relative to the fixed shift. No formal blind listening results are available. This does not establish perceptual superiority.
