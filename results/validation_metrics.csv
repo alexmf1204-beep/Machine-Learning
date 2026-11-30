@@ -1,0 +1,4 @@
+Method,Pitch correction MAE (semitones),Local pitch shape MAE (semitones)
+No change,1.6598163767101362,
+Fixed shift,1.7113145645977794,1.711314546889153
+U-Net,1.702031004077925,1.7020310111667798
